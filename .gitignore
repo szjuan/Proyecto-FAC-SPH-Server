@@ -1,0 +1,4 @@
+.venv/
+.hpc_gui/
+__pycache__/
+/resultados/
